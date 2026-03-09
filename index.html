@@ -241,7 +241,7 @@
   <p>But what is it really like to live here? What do the brochures leave out? And which neighborhood within Grande Dunes is the best fit for your lifestyle?</p>
   <p>This guide is written by someone who walks these streets, knows the neighbors, and understands the real day-to-day experience of living in Seville at Grande Dunes. Whether you are relocating from the Northeast, searching for a second home, or building a legacy property for your family, this guide will give you the inside perspective you cannot get from a Google search.</p>
 
-  <div class="lifestyle-box" style="text-align:left; background: var(--white); border-left: 4px solid var(--warm-gold); border: 2px solid var(--warm-gold); border-left: 5px solid var(--warm-gold);">
+  <div class="lifestyle-box" style="text-align:left; background: var(--white); border: 2px solid var(--warm-gold); border-left: 5px solid var(--warm-gold);">
     <div class="box-label" style="color: var(--dk-green); margin-bottom: 16px; font-weight: 700; font-size: 13px;">What You Will Find in This Guide</div>
     <p style="margin-bottom:8px; font-size: 15px;">&#10003;&nbsp; Why Grande Dunes stands apart from every other community on the Grand Strand</p>
     <p style="margin-bottom:8px; font-size: 15px;">&#10003;&nbsp; What makes Seville the most exclusive neighborhood inside Grande Dunes</p>
@@ -455,28 +455,25 @@
   <div class="agent-details">MCMT Global | Coldwell Banker Sea Coast Advantage</div>
   <div class="agent-details">200+ Transactions | $50M+ Career Sales | Fluent in English &amp; Spanish</div>
   <div class="agent-phone"><a href="tel:8646841337">(864) 684-1337</a></div>
-  <a href="https://mcmtglobal.com" class="agent-web" target="_blank">mcmtglobal.com</a>
+  <a href="https://mcmtglobal.com" class="agent-web" target="_blank" rel="noopener noreferrer">mcmtglobal.com</a>
   <br>
   <a href="tel:8646841337" class="cta-btn">Call Now</a>
 </section>
 
 <!-- ── SITE FOOTER ── -->
 <footer class="site-footer">
-  &copy; 2026 MCMT Global. All rights reserved. | <a href="https://mcmtglobal.com" target="_blank">mcmtglobal.com</a>
+  &copy; 2026 MCMT Global. All rights reserved. | <a href="https://mcmtglobal.com" target="_blank" rel="noopener noreferrer">mcmtglobal.com</a>
 </footer>
 
 <script>
   // Show/hide sticky nav on scroll
   const nav = document.getElementById('topnav');
-  let lastScroll = 0;
   window.addEventListener('scroll', () => {
-    const y = window.scrollY;
-    if (y > window.innerHeight * 0.8) {
+    if (window.scrollY > window.innerHeight * 0.8) {
       nav.classList.add('visible');
     } else {
       nav.classList.remove('visible');
     }
-    lastScroll = y;
   });
 
   // Smooth scroll for anchor links
